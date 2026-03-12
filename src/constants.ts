@@ -1,0 +1,1 @@
+export const DATABASE_NAME = "My_backend_day_10";
